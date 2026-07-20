@@ -1,0 +1,269 @@
+.summrization{
+
+background: linear-gradient(to right, #fdfbfb, #ebedee);
+}
+.summary-header{
+    font-weight: 800;
+    font-size: 50px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+.summary-header-line{
+   
+    background: linear-gradient(90deg, #fff, #a8b8ff);
+}
+
+.summary-title{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.left-h2-summary{
+    color:#6C69CC;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* toggle */
+.toggle{
+
+  position: relative;
+
+}
+.toggle::after{
+  content: "long";
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 30px;
+  width: 50%;
+   background: linear-gradient(135deg, #667eea , #764ba2 );
+  transition: all 0.5s;
+  color: white;
+
+   display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle.long::after{
+  left: 0;
+  content: "long";
+}
+.toggle.short::after{
+  left: 50%;
+  content: "short";
+}
+/* notification toggle */
+
+.notification_toggle{
+
+  position: relative;
+
+}
+.notification_toggle::after{
+  content: "off";
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 30px;
+  width: 50%;
+   background: linear-gradient(135deg, #667eea , #764ba2 );
+
+  transition: all 0.5s;
+  color: white;
+
+   display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* off */
+.notification_toggle.false::after{
+  left: 0;
+  content: "off";
+}
+/* on */
+.notification_toggle.true::after{
+  left: 50%;
+  content: "on";
+}
+
+
+/* **** */
+.upload-btn-summary{
+    background: linear-gradient(135deg, #667eea , #764ba2 );
+
+ 
+  color: white;
+  padding: 20px 30px;
+  border-radius: 20px;
+  font-size: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: box-shadow 0.3s;
+  text-align: center;
+}
+
+.upload-btn-summary:hover{
+    background: linear-gradient(135deg, #764ba2  , #667eea );
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 15px #00d4ff;
+
+}
+.or-span{
+    background: linear-gradient(135deg, #f0f0ff 0%, #e8e8ff 100%);
+    color: #667eea;
+    font-weight: 500;
+    
+}
+
+.p-support{
+    font-size: 15px;
+}
+.upload-btn-summary-text{
+    background: linear-gradient(135deg, #667eea , #764ba2 );
+     
+  color: white;
+  padding: 15px 0px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: box-shadow 0.3s;
+  text-align: center;
+
+}
+
+.upload-btn-summary-text:hover{
+    background: linear-gradient(135deg, #764ba2  , #667eea );
+
+  
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 15px #00d4ff;
+
+}
+
+.my_summary{
+   height: 350px;
+
+    overflow: auto;
+}
+.disabled-upload {
+  opacity: 0.6;        
+  cursor: not-allowed;  
+
+}
+
+
+.chat-badge {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    z-index: 9999;
+
+    transition: all 0.3s ease;
+}
+
+
+.chat-badge:hover {
+    box-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
+}
+
+.chat-dot {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+
+@media (max-width: 768px) {
+    .chat-badge {
+        width: 55px;
+        height: 55px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+
+
+@media (max-width: 770px) {
+  .summary-header {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 549px) {
+  .summary-header {
+    font-size: 23px;
+    background-color: red;
+  }
+}
+
+
+/* ************************ */
+
+
+.download-btn {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.4);
+}
+
+
+.mdownload-btn{
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+
+  border-radius: 8px;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  transition: all 0.3s;
+   box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+   font-weight: 500;
+
+}
+.mdownload-btn:hover{
+  transform: translateY(-2px);
+
+}
+
+
+

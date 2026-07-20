@@ -1,0 +1,90 @@
+ .home{
+color: white;
+background-size: 100% 100%;
+background-image: url("../../assets/images/ai.webp");
+position: relative;
+
+}
+.home .overlay {
+  position: absolute;
+  top:0;
+  left:0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.3); 
+  z-index: 1;
+}
+.home .container {
+  position: relative;
+  z-index:2;  
+  color: white;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+
+}
+.home-title{
+font-size:44px;
+font-weight:bold;
+}
+
+.home-title span{
+color:#00d4ff;
+}
+
+.home-desc{
+margin-top:25px;
+font-size:20px;
+line-height:1.6;
+ text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+
+}
+
+.upload-btn{
+  background: linear-gradient(90deg, #00d4ff, #0066ff);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: box-shadow 0.3s;
+}
+
+.upload-btn:hover{
+  background: linear-gradient(90deg,#0066ff,    #00d4ff);
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 0 15px #00d4ff;
+
+}
+
+
+@media (max-width: 576px) {
+    .home{
+        text-align: center;
+    }
+  .home-title {
+    font-size: 28px;
+  }
+  .home-desc {
+    font-size: 18px;
+  }
+  .upload-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+   
+  }
+}
+
+
+.home-card-Data p{
+  line-height: 1.6;
+}
+.home-card-Data{
+  border-radius: 30px;
+  font-size: 18px;
+  background: linear-gradient(135deg, #a0c4ff, #b084cc);
+
+
+}
+
+
+

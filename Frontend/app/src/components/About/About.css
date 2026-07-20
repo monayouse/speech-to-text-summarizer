@@ -1,0 +1,111 @@
+.aboutt{
+    
+    background-color: #c3dafe;
+}
+.aboutheader{
+    font-weight: 700;
+    font-size: 55px;
+    color: #222;
+}
+
+.platform{
+    color: #764ba2;
+    position: relative;
+}
+.platform::after{
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 3px;
+    background-color: #764ba2;
+    left: 0;
+    top: 100%;
+    border-radius: 2px;
+    transition: all 0.8s;
+}
+
+.aboutheader:hover .platform::after{
+    width: 100%;
+}
+
+.about-description p{
+    font-size: 20px;
+}
+.about-description {
+    background-color: rgb(255, 255, 255,0.1);
+    transition: all 0.5s ;
+}
+
+.about-description:hover{
+    transform: scale(1.02);
+    
+}
+
+.about-card-conten h2{
+    font-weight: 700;
+   
+    
+}
+
+.about-cont-line{
+    position: relative;
+}
+.about-cont-line::after{
+    content: "";
+    position: absolute;
+    width: 15%;
+    height: 3.5px;
+    
+     background: linear-gradient(90deg, #667eea, #764ba2);
+    left: 0;
+    top: 100%;
+    border-radius: 2px;
+    transition: all 0.8s;
+    margin-top: 10px;
+}
+
+.about-card-conten p{
+    font-size: 20px;
+     color: #333;
+    line-height: 1.8;
+} 
+
+.about-card-conten {
+   border-radius: 30px;
+  overflow: hidden;
+    position: relative;
+
+    background: linear-gradient(135deg, #a0c4ff, #b084cc); 
+ 
+
+}
+
+.about-card-conten::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #667eea, #764ba2, #ffd700, #ffa500);
+    background-size: 300% 100%;
+    animation: gradientMove 3s ease infinite;
+}
+.about-card:hover .about-cont-line::after{
+    width: 30%;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+ @media (max-width: 768px) {
+  .aboutheader {
+    font-size: 2.5rem;
+    
+  }
+
+} 

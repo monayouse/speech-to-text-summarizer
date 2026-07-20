@@ -1,0 +1,19 @@
+.icon{
+    font-size: 30px;
+}
+
+.bCard{
+     background: linear-gradient(135deg,#4facfe,#00f2fe); 
+}
+.pCard{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+.oCard{
+     background: linear-gradient(135deg,#f7971e,#ffd200); 
+}
+.gCard{
+    background: linear-gradient(135deg,#00c9ff,#92fe9d);
+}
+.jobs{
+    background-color: #eef1f4 ;
+}
